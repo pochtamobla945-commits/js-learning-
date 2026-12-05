@@ -17,6 +17,5 @@ console.log(expensive)
 const values = portfolio.map(value)
 let total = 0
 for (let i = 0; i < values.length; i++) {
-    console.log(values[i])
     total += values[i]}
 console.log(total)
